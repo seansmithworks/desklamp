@@ -1,7 +1,7 @@
 {
   "name": "@seansmithworks/desklamp",
   "version": "1.0.0",
-  "description": "Installs Desklamp, a macOS menu bar app that keeps your Mac awake.",
+  "description": "Installs DeskLamp, a macOS menu bar app that keeps your Mac awake.",
   "license": "MIT",
   "author": "Sean Smith",
   "repository": {

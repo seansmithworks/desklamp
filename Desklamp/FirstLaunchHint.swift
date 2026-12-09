@@ -31,7 +31,7 @@ final class FirstLaunchHint {
             UserDefaults.standard.hasShownFirstLaunchHint = true
 
             let label = NSTextField(wrappingLabelWithString:
-                "Desklamp lives here. Click to keep your Mac awake. Right-click for timers and Launch at Login.")
+                "DeskLamp lives here. Click to keep your Mac awake. Right-click for timers and Launch at Login.")
             label.font = .systemFont(ofSize: NSFont.systemFontSize)
             label.preferredMaxLayoutWidth = 240
             let size = label.sizeThatFits(NSSize(width: 240, height: CGFloat.greatestFiniteMagnitude))

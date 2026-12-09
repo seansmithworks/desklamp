@@ -10,7 +10,7 @@ final class StatusItemController: NSObject, NSApplicationDelegate, NSMenuDelegat
     private let firstLaunchHint = FirstLaunchHint()
 
     private static let appName =
-        Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "Desklamp"
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "DeskLamp"
 
     private static let durations: [(String, TimeInterval?)] = [
         ("Indefinitely", nil),

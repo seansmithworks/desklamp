@@ -1,10 +1,10 @@
-# Desklamp
+# DeskLamp
 
-<img src="design/app-icon/final/final-C.png" width="128" alt="Desklamp app icon">
+<img src="design/app-icon/final/final-C.png" width="128" alt="DeskLamp app icon">
 
 A tiny macOS menu bar app that keeps your Mac awake. The menu bar icon is a desk lamp whose beam ages over a long session: it dims after 3 hours and breaks up into flickering bands after 6 hours.
 
-![Desklamp in the menu bar](design/app-icon/final/menubar-desklamp.png)
+![DeskLamp in the menu bar](design/app-icon/final/menubar-desklamp.png)
 
 ## Install
 
@@ -49,7 +49,7 @@ scripts/install.sh
 
 ## How it works
 
-Desklamp holds an IOKit `PreventUserIdleSystemSleep` power assertion, plus a display-sleep assertion unless Allow Display Sleep is on. The app is sandboxed, has no network access, and collects nothing.
+DeskLamp holds an IOKit `PreventUserIdleSystemSleep` power assertion, plus a display-sleep assertion unless Allow Display Sleep is on. The app is sandboxed, has no network access, and collects nothing.
 
 ## Credits
 
