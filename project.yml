@@ -20,7 +20,7 @@ targets:
     info:
       path: Desklamp/Info.plist
       properties:
-        CFBundleDisplayName: Desklamp
+        CFBundleDisplayName: DeskLamp
         LSUIElement: true
     entitlements:
       path: Desklamp/Desklamp.entitlements
